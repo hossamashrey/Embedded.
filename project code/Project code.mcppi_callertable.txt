@@ -1,0 +1,17 @@
+main
+	__CC2DW
+		____DoICP
+	config
+	caseone
+		westconfig
+		southconfig
+	casetwo
+		westconfig
+		southconfig
+	casethree
+		westconfig
+		southconfig
+	casefour
+		westconfig
+		southconfig
+interrupt
